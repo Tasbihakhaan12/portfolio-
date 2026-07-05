@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tasbiha Zaman — Website &amp; Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="grain"></div>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__brand">
+      <span class="nav__logo" aria-hidden="true">
+        <svg viewBox="0 0 48 48" width="38" height="38">
+          <circle cx="24" cy="24" r="23" fill="var(--gold)" />
+          <text x="24" y="31" text-anchor="middle" font-family="Fraunces, serif" font-size="20" font-weight="700"
+            fill="var(--ink)">TZ</text>
+        </svg>
+      </span>
+      <span class="nav__brand-name">Tasbiha Zaman</span>
+    </a>
+
+    <input type="checkbox" id="navCheck" class="nav__check" hidden>
+
+    <nav class="nav__links" id="navLinks">
+      <a href="#about" class="nav__link">About</a>
+      <a href="#skills" class="nav__link">Skills</a>
+      <a href="#certificates" class="nav__link">Certificates</a>
+      <a href="#projects" class="nav__link">Projects</a>
+      <a href="#connect" class="nav__link">Connect</a>
+    </nav>
+
+    <a href="#connect" class="nav__cta">Let's talk</a>
+
+    <label for="navCheck" class="nav__toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </label>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="top">
+    <div class="hero__inner">
+      <div class="hero__text">
+        <p class="eyebrow">Karachi, Pakistan — Available for work</p>
+        <h1 class="hero__name">Tasbiha Zaman</h1>
+        <p class="hero__role">Website Developer <span class="hero__role-accent">&amp; Frontend Specialist</span></p>
+        <p class="hero__sub">
+          I design and build responsive websites from the ground up. Frontend
+          development is where I'm strongest today, backend work with Python is
+          underway, and I'm working toward full-stack. I'm also a BSCS student
+          at Allama Iqbal Open University, with plans to specialise in AI down
+          the road.
+        </p>
+        <div class="hero__cta-row">
+          <a href="#projects" class="btn btn--primary">View my work</a>
+          <a href="#connect" class="btn btn--ghost">Get in touch</a>
+        </div>
+        <ul class="hero__tags" id="heroTags">
+          <li tabindex="0">HTML</li>
+          <li tabindex="0">CSS</li>
+          <li tabindex="0">JavaScript</li>
+          <li tabindex="0">Bootstrap</li>
+          <li tabindex="0">Python</li>
+          <li tabindex="0">UI Design</li>
+        </ul>
+      </div>
+
+      <div class="hero__visual">
+        <div class="portrait">
+          <span class="portrait__ring"></span>
+          <span class="portrait__ring portrait__ring--outer"></span>
+          <div class="portrait__photo">
+            <img src="./images/Tasbiha.png" alt="Portrait of Tasbiha Zaman">
+          </div>
+          <span class="portrait__badge">BSCS Student</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__scroll">
+      <span></span> lets starts
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="section__head">
+      <p class="eyebrow">About</p>
+      <h2 class="section__title">Designer's eye, developer's hands.</h2>
+    </div>
+
+    <div class="about__grid">
+      <p class="about__lead">
+        I started with design — composing layouts and visual identities in
+        Canva — before moving into code so I could build the things I imagined
+        myself. That path shapes how I work today: every interface starts as a
+        design decision, then gets built to hold up on every screen size.
+      </p>
+      <div class="about__facts">
+        <div class="fact">
+          <span class="fact__num">01</span>
+          <p><strong>Frontend Development</strong><br>HTML, CSS, JavaScript &amp; Bootstrap — semantic, responsive, and
+            fast.</p>
+        </div>
+        <div class="fact">
+          <span class="fact__num">02</span>
+          <p><strong>UI &amp; Brand Design</strong><br>Layouts, social kits, and brand visuals designed in Canva.</p>
+        </div>
+        <div class="fact">
+          <span class="fact__num">03</span>
+          <p><strong>Going Full-Stack</strong><br>Frontend is solid, backend is underway with Python — building toward
+            full-stack, then AI.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="about__footnote">
+      <span>🎓 BSCS Student — Allama Iqbal Open University</span>
+      <span>🎯 Future goal — specialising in AI</span>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="skills" id="skills">
+    <div class="section__head">
+      <p class="eyebrow">Skills</p>
+      <h2 class="section__title">What I build with.</h2>
+    </div>
+
+    <div class="skills__grid">
+      <div class="skill-card">
+        <span class="skill-card__label">01</span>
+        <h3>HTML</h3>
+        <p>Semantic structure that holds up — clean markup, accessible by default.</p>
+      </div>
+      <div class="skill-card">
+        <span class="skill-card__label">02</span>
+        <h3>CSS</h3>
+        <p>Layouts built with Flexbox &amp; Grid, styled with intention, not defaults.</p>
+      </div>
+      <div class="skill-card">
+        <span class="skill-card__label">03</span>
+        <h3>JavaScript</h3>
+        <p>Interactivity that feels natural — menus, forms, and dynamic content.</p>
+      </div>
+      <div class="skill-card">
+        <span class="skill-card__label">04</span>
+        <h3>Bootstrap</h3>
+        <p>Rapid, consistent, responsive layouts for client-ready builds.</p>
+      </div>
+      <div class="skill-card">
+        <span class="skill-card__label">05</span>
+        <h3>Python</h3>
+        <p>Building logic and fundamentals for the backend side of full-stack work.</p>
+      </div>
+      <div class="skill-card">
+        <span class="skill-card__label">06</span>
+        <h3>UI &amp; Canva Design</h3>
+        <p>Visual identity, layout composition, and brand design work.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CERTIFICATES ===== -->
+  <section class="certificates" id="certificates">
+    <div class="section__head">
+      <p class="eyebrow">Certificates</p>
+      <h2 class="section__title">Verified &amp; completed.</h2>
+      <p class="section__desc">Cisco Networking Academy, via Saylani Welfare International Trust &amp; the Python
+        Institute.</p>
+    </div>
+
+    <div class="cert__grid">
+      <figure class="cert-card">
+        <div class="cert-card__frame">
+          <img src="./images/html.png" alt="HTML Essentials certificate awarded to Tasbiha Zaman">
+        </div>
+        <figcaption>
+          <h3>HTML Essentials</h3>
+          <span>Completed 20 Jan 2026</span>
+        </figcaption>
+      </figure>
+
+      <figure class="cert-card">
+        <div class="cert-card__frame">
+          <img src="./images/css.png" alt="CSS Essentials certificate awarded to Tasbiha Zaman">
+        </div>
+        <figcaption>
+          <h3>CSS Essentials</h3>
+          <span>Completed 28 Mar 2026</span>
+        </figcaption>
+      </figure>
+
+      <figure class="cert-card">
+        <div class="cert-card__frame">
+          <img src="./images/python.png" alt="Python Essentials 1 certificate awarded to Tasbiha Zaman">
+        </div>
+        <figcaption>
+          <h3>Python Essentials 1</h3>
+          <span>Completed 05 Mar 2026</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="projects" id="projects">
+    <div class="section__head">
+      <p class="eyebrow">Projects</p>
+      <h2 class="section__title">Recent work.</h2>
+      <p class="section__desc">Each project opens on LinkedIn, where the build video plays.</p>
+    </div>
+
+    <div class="projects__list">
+      <a class="project-card"
+        href="https://www.linkedin.com/posts/tasbihazaman_aurorabetabcafe-websitelaunch-brandbuilding-activity-7428228774544130048-6Llm"
+        target="_blank" rel="noopener">
+        <div class="project-card__index">01</div>
+        <div class="project-card__body">
+          <h3>Aurora Beta Café — Website Launch</h3>
+          <p>A full brand &amp; website build for a café concept — from layout and visual identity to a live, responsive
+            site.</p>
+          <div class="project-card__tags">
+            <span>Brand Building</span><span>Website Launch</span><span>UI Design</span>
+          </div>
+          <span class="project-card__link">View on LinkedIn ↗</span>
+        </div>
+      </a>
+
+      <a class="project-card" href="https://www.linkedin.com/posts/tasbihazaman_smit-activity-7425698097583955969-k-9u"
+        target="_blank" rel="noopener">
+        <div class="project-card__index">02</div>
+        <div class="project-card__body">
+          <h3>SMIT Activity — Frontend Practice</h3>
+          <p>A hands-on build completed as part of Saylani Mass IT Training — applying frontend fundamentals to a real
+            project brief.</p>
+          <div class="project-card__tags">
+            <span>Frontend</span><span>SMIT</span><span>HTML/CSS/JS</span>
+          </div>
+          <span class="project-card__link">View on LinkedIn ↗</span>
+        </div>
+      </a>
+
+      <a class="project-card"
+        href="https://www.linkedin.com/posts/tasbihazaman_ramadan-creativity-learning-activity-7440257829082603520-irJI"
+        target="_blank" rel="noopener">
+        <div class="project-card__index">03</div>
+        <div class="project-card__body">
+          <h3>Ramadan: Creativity &amp; Learning</h3>
+          <p>A creative project made during Ramadan, blending design thinking with continuous learning.</p>
+          <div class="project-card__tags">
+            <span>Creativity</span><span>Learning</span><span>Design</span>
+          </div>
+          <span class="project-card__link">View on LinkedIn ↗</span>
+        </div>
+      </a>
+
+      <a class="project-card" href="https://www.linkedin.com/posts/tasbihazaman_smit-activity-7425561039074680832-aygw"
+        target="_blank" rel="noopener">
+        <div class="project-card__index">04</div>
+        <div class="project-card__body">
+          <h3>SMIT Activity — Design Challenge</h3>
+          <p>Another SMIT training exercise, focused on translating a design brief into a working interface.</p>
+          <div class="project-card__tags">
+            <span>Frontend</span><span>SMIT</span><span>UI</span>
+          </div>
+          <span class="project-card__link">View on LinkedIn ↗</span>
+        </div>
+      </a>
+    </div>
+
+    <div class="projects__more">
+      <p>More builds and code live on GitHub.</p>
+      <a href="https://github.com/Tasbihakhaan12" target="_blank" rel="noopener" class="btn btn--ghost">Browse GitHub
+        ↗</a>
+    </div>
+  </section>
+
+  <!-- ===== CONNECT ===== -->
+  <section class="connect" id="connect">
+    <div class="connect__inner">
+      <p class="eyebrow">Connect</p>
+      <h2 class="section__title">Let's build something.</h2>
+      <p class="connect__desc">
+        Every great website starts with someone taking a chance on an idea —
+        let this be that moment. Reach out, and let's build something you'll
+        be proud to put your name on.
+      </p>
+
+      <div class="connect__layout">
+        <form class="contact-form" id="contactForm" action="https://formspree.io/f/your-form-id" method="POST"
+          novalidate>
+          <div class="contact-form__row">
+            <label for="cf-name">Name</label>
+            <input type="text" id="cf-name" name="name" placeholder="Your full name" required>
+          </div>
+          <div class="contact-form__row">
+            <label for="cf-email">Email</label>
+            <input type="email" id="cf-email" name="email" placeholder="you@example.com" required>
+          </div>
+          <div class="contact-form__row">
+            <label for="cf-message">Message</label>
+            <textarea id="cf-message" name="message" rows="5" placeholder="Tell me a little about your project..."
+              required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary contact-form__submit">Send message</button>
+          <p class="contact-form__status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="connect__grid">
+          <a class="connect-card" href="https://github.com/Tasbihakhaan12" target="_blank" rel="noopener">
+            <span class="connect-card__icon">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <path
+                  d="M12 0C5.37 0 0 5.5 0 12.3c0 5.43 3.44 10.03 8.2 11.66.6.11.82-.27.82-.6 0-.29-.01-1.06-.02-2.08-3.34.75-4.04-1.66-4.04-1.66-.55-1.43-1.34-1.82-1.34-1.82-1.09-.77.08-.75.08-.75 1.2.09 1.84 1.26 1.84 1.26 1.07 1.87 2.81 1.33 3.5 1.02.11-.79.42-1.33.76-1.64-2.66-.31-5.47-1.36-5.47-6.04 0-1.33.46-2.42 1.23-3.28-.12-.31-.53-1.56.12-3.25 0 0 1-.33 3.3 1.25a11.2 11.2 0 0 1 6 0c2.3-1.58 3.3-1.25 3.3-1.25.65 1.69.24 2.94.12 3.25.77.86 1.23 1.95 1.23 3.28 0 4.69-2.81 5.73-5.49 6.03.43.38.81 1.13.81 2.28 0 1.65-.02 2.98-.02 3.38 0 .33.22.72.83.6C20.56 22.32 24 17.73 24 12.3 24 5.5 18.63 0 12 0Z" />
+              </svg>
+            </span>
+            <span class="connect-card__label">GitHub</span>
+            <span class="connect-card__handle">Tasbihakhaan12</span>
+          </a>
+
+          <a class="connect-card" href="https://www.linkedin.com/in/tasbihazaman" target="_blank" rel="noopener">
+            <span class="connect-card__icon">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <path
+                  d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.8 0 0 .78 0 1.75v20.5C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.75V1.75C24 .78 23.2 0 22.22 0Z" />
+              </svg>
+            </span>
+            <span class="connect-card__label">LinkedIn</span>
+            <span class="connect-card__handle">tasbihazaman</span>
+          </a>
+
+          <a class="connect-card" href="https://www.instagram.com/shadowstack.tech" target="_blank" rel="noopener">
+            <span class="connect-card__icon">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <path
+                  d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.24 2.23.41.56.21.96.47 1.38.89.42.42.68.82.89 1.38.17.42.36 1.06.41 2.23.06 1.27.07 1.64.07 4.85 0 3.2-.01 3.58-.07 4.85-.05 1.17-.24 1.8-.41 2.23-.21.56-.47.96-.89 1.38-.42.42-.82.68-1.38.89-.42.17-1.06.36-2.23.41-1.27.06-1.64.07-4.85.07-3.2 0-3.58-.01-4.85-.07-1.17-.05-1.8-.24-2.23-.41a3.75 3.75 0 0 1-1.38-.89 3.75 3.75 0 0 1-.89-1.38c-.17-.42-.36-1.06-.41-2.23-.06-1.27-.07-1.64-.07-4.85 0-3.2.01-3.58.07-4.85.05-1.17.24-1.8.41-2.23.21-.56.47-.96.89-1.38.42-.42.82-.68 1.38-.89.42-.17 1.06-.36 2.23-.41 1.27-.06 1.64-.07 4.85-.07ZM12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.8.31-1.48.72-2.15 1.4A5.87 5.87 0 0 0 .6 4.17c-.3.75-.5 1.63-.56 2.9C0 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.9.31.79.72 1.47 1.4 2.14.67.68 1.35 1.09 2.14 1.4.75.3 1.63.5 2.9.56C8.33 24 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.9-.56.79-.31 1.47-.72 2.14-1.4.68-.67 1.09-1.35 1.4-2.14.3-.75.5-1.63.56-2.9.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.9a5.87 5.87 0 0 0-1.4-2.14A5.87 5.87 0 0 0 19.85.63c-.75-.3-1.63-.5-2.9-.56C15.67.01 15.26 0 12 0Zm0 5.84A6.16 6.16 0 1 0 12 18.16 6.16 6.16 0 0 0 12 5.84Zm0 10.16a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm6.41-10.4a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0Z" />
+              </svg>
+            </span>
+            <span class="connect-card__label">Instagram</span>
+            <span class="connect-card__handle">shadowstack.tech</span>
+          </a>
+
+          <a class="connect-card" href="https://youtube.com/@tabixdeveloper579" target="_blank" rel="noopener">
+            <span class="connect-card__icon">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <path
+                  d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.38.55A3.02 3.02 0 0 0 .5 6.19 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.81 3.02 3.02 0 0 0 2.12 2.14C4.5 20.5 12 20.5 12 20.5s7.5 0 9.38-.55a3.02 3.02 0 0 0 2.12-2.14A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.81ZM9.6 15.6V8.4l6.27 3.6-6.27 3.6Z" />
+              </svg>
+            </span>
+            <span class="connect-card__label">YouTube</span>
+            <span class="connect-card__handle">@tabixdeveloper579</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer__top-row">
+      <div class="footer__brand">
+        <span class="nav__logo" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="34" height="34">
+            <circle cx="24" cy="24" r="23" fill="var(--gold)" />
+            <text x="24" y="31" text-anchor="middle" font-family="Fraunces, serif" font-size="20" font-weight="700"
+              fill="var(--ink)">TZ</text>
+          </svg>
+        </span>
+        <div>
+          <p class="footer__name">Tasbiha Zaman</p>
+          <p class="footer__tag">Website Developer &amp; UI Designer, Karachi</p>
+        </div>
+      </div>
+
+      <nav class="footer__links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#projects">Projects</a>
+        <a href="#connect">Connect</a>
+      </nav>
+
+      <div class="footer__social">
+        <a href="https://github.com/Tasbihakhaan12" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+            <path
+              d="M12 0C5.37 0 0 5.5 0 12.3c0 5.43 3.44 10.03 8.2 11.66.6.11.82-.27.82-.6 0-.29-.01-1.06-.02-2.08-3.34.75-4.04-1.66-4.04-1.66-.55-1.43-1.34-1.82-1.34-1.82-1.09-.77.08-.75.08-.75 1.2.09 1.84 1.26 1.84 1.26 1.07 1.87 2.81 1.33 3.5 1.02.11-.79.42-1.33.76-1.64-2.66-.31-5.47-1.36-5.47-6.04 0-1.33.46-2.42 1.23-3.28-.12-.31-.53-1.56.12-3.25 0 0 1-.33 3.3 1.25a11.2 11.2 0 0 1 6 0c2.3-1.58 3.3-1.25 3.3-1.25.65 1.69.24 2.94.12 3.25.77.86 1.23 1.95 1.23 3.28 0 4.69-2.81 5.73-5.49 6.03.43.38.81 1.13.81 2.28 0 1.65-.02 2.98-.02 3.38 0 .33.22.72.83.6C20.56 22.32 24 17.73 24 12.3 24 5.5 18.63 0 12 0Z" />
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/tasbihazaman" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+            <path
+              d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.8 0 0 .78 0 1.75v20.5C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.75V1.75C24 .78 23.2 0 22.22 0Z" />
+          </svg>
+        </a>
+        <a href="https://www.instagram.com/shadowstack.tech" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+            <path
+              d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.24 2.23.41.56.21.96.47 1.38.89.42.42.68.82.89 1.38.17.42.36 1.06.41 2.23.06 1.27.07 1.64.07 4.85 0 3.2-.01 3.58-.07 4.85-.05 1.17-.24 1.8-.41 2.23-.21.56-.47.96-.89 1.38-.42.42-.82.68-1.38.89-.42.17-1.06.36-2.23.41-1.27.06-1.64.07-4.85.07-3.2 0-3.58-.01-4.85-.07-1.17-.05-1.8-.24-2.23-.41a3.75 3.75 0 0 1-1.38-.89 3.75 3.75 0 0 1-.89-1.38c-.17-.42-.36-1.06-.41-2.23-.06-1.27-.07-1.64-.07-4.85 0-3.2.01-3.58.07-4.85.05-1.17.24-1.8.41-2.23.21-.56.47-.96.89-1.38.42-.42.82-.68 1.38-.89.42-.17 1.06-.36 2.23-.41 1.27-.06 1.64-.07 4.85-.07ZM12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.8.31-1.48.72-2.15 1.4A5.87 5.87 0 0 0 .6 4.17c-.3.75-.5 1.63-.56 2.9C0 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.9.31.79.72 1.47 1.4 2.14.67.68 1.35 1.09 2.14 1.4.75.3 1.63.5 2.9.56C8.33 24 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.9-.56.79-.31 1.47-.72 2.14-1.4.68-.67 1.09-1.35 1.4-2.14.3-.75.5-1.63.56-2.9.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.9a5.87 5.87 0 0 0-1.4-2.14A5.87 5.87 0 0 0 19.85.63c-.75-.3-1.63-.5-2.9-.56C15.67.01 15.26 0 12 0Zm0 5.84A6.16 6.16 0 1 0 12 18.16 6.16 6.16 0 0 0 12 5.84Zm0 10.16a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm6.41-10.4a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0Z" />
+          </svg>
+        </a>
+        <a href="https://youtube.com/@tabixdeveloper579" target="_blank" rel="noopener" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+            <path
+              d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.38.55A3.02 3.02 0 0 0 .5 6.19 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.81 3.02 3.02 0 0 0 2.12 2.14C4.5 20.5 12 20.5 12 20.5s7.5 0 9.38-.55a3.02 3.02 0 0 0 2.12-2.14A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.81ZM9.6 15.6V8.4l6.27 3.6-6.27 3.6Z" />
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer__bottom-row">
+      <p>© <span id="year"></span> Tasbiha Zaman. Designed &amp; built with care in Karachi.</p>
+      <a href="#top" class="footer__top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
